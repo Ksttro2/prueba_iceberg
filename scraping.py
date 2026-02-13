@@ -81,7 +81,7 @@ def scrape_pdp(url: str) -> dict:
         "spm_cnt": "a21ybx.item.0.0",
     }
 
-    PROXY = "http://codify-dc-any:58ADAB79s03h8TJ@gw.netnut.net:5959"
+    
     PROXIES = {"http": PROXY, "https": PROXY}
 
     data = {"data": data_str}
