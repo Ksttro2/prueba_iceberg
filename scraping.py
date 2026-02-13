@@ -3,6 +3,14 @@ import json
 import time
 from urllib.parse import urlparse, parse_qs
 import requests
+import os
+from dotenv import load_dotenv
+
+# Carga las variables desde el archivo .env
+load_dotenv()
+
+# Accede a las variables usando os.getenv()
+PROXY = os.getenv('PROXY')
 
 
 APP_KEY = "34839810"
